@@ -33,8 +33,9 @@ Penetration testing and vulnerability assessment reports based on retired Hack T
 | **Access** | Anonymous FTP · Credential Discovery · Telnet · Windows Privilege Escalation | [View Report](./machines/Access/Access_Security_Assessment_Report.pdf) |
 | **Admirer** | Adminer · Arbitrary File Read · Credential Discovery · Python Import Hijacking · Privilege Escalation | [View Report](./machines/Admirer/Admirer_Security_Assessment_Report.pdf) |
 | **Cap** | IDOR · PCAP Analysis · Credential Reuse · Linux Privilege Escalation | [View Report](./machines/Cap/Cap_Security_Assessment_Report.pdf) |
-| **Valentine** | Heartbleed · SSH Key Recovery · tmux · Linux Privilege Escalation | [View Report](./machines/Valentine/Valentine_Security_Assessment_Report.pdf) |
 | **Curling** | Joomla · Credential Recovery · PHP Execution · Cron Job Exploitation · Linux Privilege Escalation | [View Report](./machines/Curling/Curling_Security_Assessment_Report.pdf) |
+| **Europa** | SQL Injection · PHP Regex Evaluation · Remote Code Execution · Cron Job Misconfiguration · Root Privilege Escalation | [View Report](./machines/Europa/HTB_Europa_Security_Assessment_Report.pdf) |
+| **Valentine** | Heartbleed · SSH Key Recovery · tmux · Linux Privilege Escalation | [View Report](./machines/Valentine/Valentine_Security_Assessment_Report.pdf) |
 
 ## Reporting Approach
 
@@ -63,4 +64,3 @@ All reports are based on **retired Hack The Box content** and are published for 
 ---
 
 **Focus:** Cybersecurity · DFIR · SOC · Penetration Testing · Security Analysis
-
