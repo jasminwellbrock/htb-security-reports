@@ -11,6 +11,7 @@ The reports document the complete attack path, from reconnaissance and enumerati
 | **Admirer** | Adminer · Arbitrary File Read · Credential Discovery · Python Import Hijacking · Privilege Escalation | [View Report](./Admirer/Admirer_Security_Assessment_Report.pdf) |
 | **Cap** | IDOR · PCAP Analysis · Credential Reuse · Privilege Escalation | [View Report](./Cap/Cap_Security_Assessment_Report.pdf) |
 | **Curling** | Joomla · Credential Recovery · PHP Execution · Cron Job Exploitation · Privilege Escalation | [View Report](./Curling/Curling_Security_Assessment_Report.pdf) |
+| **Europa** | SQL Injection · PHP Regex Evaluation · Remote Code Execution · Cron Job Misconfiguration · Root Privilege Escalation | [View Report](./Europa/HTB_Europa_Security_Assessment_Report.pdf) |
 | **Valentine** | Heartbleed · SSH Key Recovery · tmux · Privilege Escalation | [View Report](./Valentine/Valentine_Security_Assessment_Report.pdf) |
 
 ## Skills Demonstrated
@@ -26,7 +27,10 @@ The reports document the complete attack path, from reconnaissance and enumerati
 - CVE Research and Validation
 - IDOR Identification & Exploitation
 - PHP Execution
+- PHP Regular Expression Analysis
 - Credential Discovery & Analysis
+- SQL Injection Testing
+- MySQL Database Enumeration
 - Base64 Decoding
 - PCAP Analysis
 - TLS Vulnerability Analysis
@@ -41,6 +45,7 @@ The reports document the complete attack path, from reconnaissance and enumerati
 - Windows Enumeration
 - Sudo Misconfiguration Analysis
 - Process and Cron Analysis
+- Cron Job Permission Analysis
 - Python Import Hijacking
 - Environment Variable Manipulation
 - SUID Exploitation
@@ -52,6 +57,8 @@ The reports document the complete attack path, from reconnaissance and enumerati
 - `runas /savecred` Abuse
 - PowerShell Scripting
 - PowerShell Reverse Shells
+- Reverse Shell Handling
+- Remote Code Execution
 - tmux Analysis
 - Technical Security Reporting
 
