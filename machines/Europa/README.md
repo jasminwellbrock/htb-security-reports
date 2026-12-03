@@ -56,7 +56,7 @@ Root Command Execution
 
 ## Report
 
-**[View the Full Security Assessment Report](./Europa_Security_Assessment_Report.pdf)**
+**[View the Full Security Assessment Report](./HTB_Europa_Security_Assessment_Report.pdf)**
 
 The PDF includes the executive summary, scope and methodology, detailed findings, CVSS vectors, evidence screenshots, impact analysis, and remediation recommendations. The root flag value is redacted.
 
